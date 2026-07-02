@@ -1,0 +1,2 @@
+"""Claims correspondence toy agent."""
+

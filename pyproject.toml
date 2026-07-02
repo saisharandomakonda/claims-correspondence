@@ -1,0 +1,26 @@
+[project]
+name = "claims-correspondence"
+version = "0.1.0"
+description = "Toy Google ADK claims correspondence agent with OpenTelemetry tracing."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "google-adk>=1.17.0",
+    "langfuse>=4.0.0",
+    "openinference-instrumentation-google-adk>=0.1.0",
+    "opentelemetry-exporter-otlp-proto-http>=1.28.0",
+    "opentelemetry-sdk>=1.28.0",
+    "python-dotenv>=1.0.1",
+    "uvicorn[standard]>=0.32.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx>=0.28.0",
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
